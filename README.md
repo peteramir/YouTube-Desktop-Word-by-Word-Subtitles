@@ -1,5 +1,17 @@
 # YouTube Desktop Word by Word Subtitles
 
+English
+
+https://github.com/user-attachments/assets/ecdb4bff-67d4-4a30-95a7-b5861702c6c6
+
+*ffmpeg command I used to compress the English video: [here](https://github.com/peteramir/YouTube-Desktop-Word-by-Word-Subtitles/blob/main/ffmpeg_English.txt)*
+
+Arabic
+
+https://github.com/user-attachments/assets/0440bf33-b0fb-4e1b-8b36-f724a28dd32b
+
+*ffmpeg command I used to compress the Arabic video: [here](https://github.com/peteramir/YouTube-Desktop-Word-by-Word-Subtitles/blob/main/ffmpeg_Arabic.txt)*
+
 Follow English or Arabic subtitles as the speaker pronounces each word. Word by Word keeps the spelling, punctuation and capitalization of the original text and uses YouTube’s auto-generated captions to time each word.
 
 English and Arabic are available separately. You can install either language or use both together.
